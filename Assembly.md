@@ -1,0 +1,1 @@
+Firstly you need to remove some 3D printing artifacts.
