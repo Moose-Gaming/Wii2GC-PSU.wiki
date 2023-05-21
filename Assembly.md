@@ -32,7 +32,7 @@ Take out the wires from the plug. Next put them into the Wii2GC according to thi
 
 **Now close the lid up and try your new GameCube power adapter!**
 
-Enjoy :)
+### Enjoy :)
 
 <img src="https://github.com/MooseGmaing/Wii2GC-PSU/blob/main/Images/Home1.png" width="480" height="270"/><img src="https://github.com/MooseGmaing/Wii2GC-PSU/blob/main/Images/Home2.png" width="480" height="270"/>
 
