@@ -1,1 +1,1 @@
-Firstly you need to remove some 3D printing artifacts.
+After your print is done you need to remove some 3D printing artifacts.
