@@ -20,11 +20,11 @@ Now you're ready to wire it up.
 ### Replacing the Plug
 Pry open the plug housing using a screwdriver. The smaller it is, the better, as you'll damage the housing less. <br>
 **WARNING!** My clone Wii PSU could be easily pried open as shown, but I recently discovered that the original PSU isn't so easy to open.
-Because I don't own an original, I can't know how to open that. If you get your PSU open, the rest of the steps should work with an original PSU.
+Because I don't own an original, I don't know how to open that. If you get your PSU open, the rest of the steps should work with an original PSU.
 
 <img src="https://github.com/MooseGmaing/Wii2GC-PSU/blob/main/Images/Assembly5.png" width="960" height="540"/>
 
-Now determine the wires' polarity (you can do this with a multimeter). **WARNING!** In my case, the positive wire was black, so double-check everything to not fry your GameCube
+Now, determine the wires' polarity (you can do this with a multimeter). **WARNING!** In my case, the positive wire was black, so double-check everything to not fry your GameCube
 
 <img src="https://github.com/MooseGmaing/Wii2GC-PSU/blob/main/Images/Assembly6.png" width="960" height="540"/>
 
